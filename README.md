@@ -14,8 +14,8 @@
 
 ## Residuals vs Actual mass values
 
-![Residuals vs Actual mass values](Image/residualvsactual.png)
+![Residuals vs Actual mass values](Images/residualvsactual.png)
 
 ## Residual distribution 
-![Residual distribution](Image/residualdistribution.png)
+![Residual distribution](Images/residualdistribution.png)
 
