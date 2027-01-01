@@ -2,7 +2,7 @@
 "A machine learning project using Random Forest Regression to predict dielectron invariant mass from particle collision data, with model evaluation, feature importance, and hyperparameter tuning."
 ## Correlation Matrix
 
-![Correlation Matrix](images/correlation_matrix.png)
+![Correlation Matrix](Images/correlation_matrix.png)
 
 ## Actual vs Predicted
 
