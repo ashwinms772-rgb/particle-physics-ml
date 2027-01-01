@@ -1,3 +1,11 @@
+Licensing Scope
+
+The MIT License in this repository applies to the original source code and other original project materials created by the repository author.
+
+Dataset exclusion: The file "data/dielectron.csv" is not covered by this MIT License. It is provided under the original CC0 1.0 Universal dedication, subject to the terms and rights applicable to that dataset.
+
+For the dataset's original source and licensing information, see the Dataset section in the README.
+
 MIT License
 
 Copyright (c) 2027 ashwinms772-rgb
