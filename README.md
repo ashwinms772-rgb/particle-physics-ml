@@ -6,8 +6,8 @@
 
 ## Actual vs Predicted
 
-![Actual vs Predicted](images/actual_vs_predicted.png)
+![Actual vs Predicted](Images/actual_vs_predicted.png)
 
 ## Feature Importance
 
-![Feature Importance](images/feature_importance.png)
+![Feature Importance](Images/feature_importance.png)
