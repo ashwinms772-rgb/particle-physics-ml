@@ -11,3 +11,10 @@
 ## Feature Importance
 
 ![Feature Importance](Images/feature_importance.png)
+
+## Residuals vs Actual mass values
+
+![Residuals vs Actual mass values]
+(Image/residualvsactual.png)
+
+
